@@ -4,7 +4,7 @@
 
 Este projeto utiliza técnicas de Machine Learning para detectar possíveis fraudes em transações de cartão de crédito.
 
-Foi utilizado o dataset público disponibilizado pelo TensorFlow, contendo mais de 280 mil transações financeiras, com uma pequena porcentagem de transações fraudulentas.
+Foi utilizado o conhecido dataset de detecção de fraudes em cartões de crédito, contendo mais de 284 mil transações financeiras realizadas por portadores de cartões europeus. O conjunto de dados é amplamente utilizado em estudos de Machine Learning e está hospedado pelo TensorFlow para fins educacionais e de pesquisa.
 
 ## Objetivo
 
@@ -14,14 +14,25 @@ Identificar transações anômalas que possam indicar fraudes utilizando algorit
 
 * Python
 * Pandas
-* Scikit-Learn
-* Isolation Forest
+* NumPY
+* Scikit-learn
+* Matplotlib
+
 
 ## Dataset
+
+O projeto utiliza o dataset público de detecção de fraudes em cartões de crédito, amplamente utilizado na comunidade de Ciência de Dados e Machine Learning.
 
 Fonte dos dados:
 
 https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+
+Características:
+- Mais de 284 mil transações.
+- Classes desbalanceadas.
+- Transações normais e fraudulentas.
+- Dados preparados para aplicações de Machine Learning.
+
 
 ## Metodologia
 
@@ -34,8 +45,8 @@ https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
 
 ## Estrutura do Projeto
 
-* README.md
-* creditcard_fraud_detection.py
+- README.md: documentação do projeto.
+- creditcard_fraud_detection.py: implementação da detecção de anomalias utilizando Isolation Forest.
 
 ## Autor
 
